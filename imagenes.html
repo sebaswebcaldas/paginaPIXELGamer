@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estructura Web con Bootstrap</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+<style>
+  body{
+    background-image: url("img/uuuuu.png");
+    
+  }
+     body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: -1;
+    }
+
+  
+</style>
+
+</head>
+<body>
+
+ 
+              <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">INICIO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="quienes.html">QUIENES SOMOS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="servicios.html">SERVICIOS O PRODUCTOS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="imagenes.html">VIDEOJUEGOS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="reseñas.html">RESEÑAS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contactanos.html">CONTACTANOS</a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<nav class="navbar bg-body-tertiary py-6" >
+  <div class="container-fluid py-1">
+    <img src="img/logo.png.png" alt="Logo" width="70" height="35" class="d-inline-block align-text-top">
+    <a class="navbar"><strong>XBOX </strong></a>
+    <a class="navbar"><strong>PLAY STATION</strong></a>
+    <a class="navbar"><strong>NINTENDO SWITCH</strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>                              </strong></a>
+     <a class="navbar-brand"><strong>                              </strong></a>
+      <a class="navbar-brand"><strong>                              </strong></a>
+     <a class="navbar-brand"><strong>                              </strong></a>
+      <a class="navbar-brand"><strong>                              </strong></a>
+       <a class="navbar-brand"><strong>                              </strong></a>
+        <a class="navbar-brand"><strong>                              </strong></a>
+      <a class="navbar-brand"><strong>                              </strong></a>
+       <a class="navbar-brand"><strong>                              </strong></a>
+          <a class="navbar-brand"><strong>                              </strong></a>
+             <a class="navbar-brand"><strong>                              </strong></a>
+    <a class="navbar-brand"><strong>       BUSCA TU JUEGO</strong></a>
+    <form class="d-flex" role="search">
+      <input class="form-control form-control-sm me-3"type="search" placeholder="search" aria-label="Search">
+      <button class="btn btn-outline-danger" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+<header id="INICIO" class="bg-dark text-white text-center py-5">
+  <div class="container">
+      <button type="button" class="btn btn-primary" id="liveToastBtn">JUEGOS MAS POPULARES Y DESEADOS</button>
+    </div>
+</header>
+
+        <div class="container d-flex justify- content-center t-6">
+              <div id="carouselExampleAutoplaying"  class="carousel slide w-80" data-bs-ride="carousel">
+  <div class="carousel-inner" >
+    <div class="carousel-item active">
+      <img src="img/CARRUSEL1.PNG" class="d-block w-102" alt="...">
+   <div class="carousel-caption d-none d-md-block">
+        <h5>EA SPORTS FC 25</h5>
+        <p>Disfruta de un realismo inigualable en EA SPORTS FC™ 25.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/CARRUSEL2.PNG" class="d-block w-100" alt="...">
+      <br>
+         <div class="carousel-caption d-none d-md-block">
+        <h5>GRAND THEFT AUTO V</h5>
+        <p>Desarrollado por Rockstar Games.</p>
+      </div>
+      
+    </div>
+    <div class="carousel-item">
+      <img src="img/CARRUSEL3.PNG" class="d-block w-100" alt="...">
+      <br>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>SPIDER-MAN </h5>
+        <p>Prepárate a trepar por las paredes y a vivir increíbles aventuras en nuestra selección de Juegos de Spiderman.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+</button>
+
+
+<header id="INICIO" class="bg-primary text-white text-center py-7 mt-3">
+  <div class="container">
+      <h1> JUEGOS DE PLAY STATION</h1>
+      <p><strong>Al Mejor Precio</strong</p>
+    </div>
+
+     </div>
+  </div>
+</header>
+
+<style>
+    @media (min-width: 970px) {
+      .col-lg-1-5 {
+        flex: 0 0 auto;
+        width: 25%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  
+  <div class="row g-4">
+
+    <!-- Tarjeta 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL1.PNG" class="card-img-top" alt="PS5">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">EA SPORTS FC 25</h5>
+          <p class="text-primary fw-bold">Precio: COP $179.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/spiderjuego.jpg" class="card-img-top" alt="Xbox">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">SPIDER-MAN</h5>
+          <p class="text-primary fw-bold">Precio:COP $249.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL2.PNG" class="card-img-top" alt="Switch OLED">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GRAND THEFT AUTO V</h5>
+          <p class="text-primary fw-bold">Precio: COP $79.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar 
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL4.PNG" class="card-img-top" alt="Elden Ring">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">THE LAST OF US</h5>
+          <p class="text-primary fw-bold">Precio: COP $189.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 5 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL5.PNG" class="card-img-top" alt="Headset Gamer">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">UNCHARTED</h5>
+          <p class="text-primary fw-bold">Precio: COP $319.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+
+
+<header id="INICIO" class="bg-success text-white text-center py-7 mt-3">
+  <div class="container">
+      <h1> JUEGOS DE XBOX</h1>
+      <p><strong>Al Mejor Precio</strong</p>
+    </div>
+
+     </div>
+  </div>
+</header>
+
+<style>
+    @media (min-width: 970px) {
+      .col-lg-1-5 {
+        flex: 0 0 auto;
+        width: 25%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  
+  <div class="row g-4">
+
+    <!-- Tarjeta 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/venta4.png" class="card-img-top" alt="PS5">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">HALO</h5>
+          <p class="text-primary fw-bold">Precio: COP $199.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL1.PNG" class="card-img-top" alt="Xbox">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">EA SPORTS FC 25</h5>
+          <p class="text-primary fw-bold">Precio:COP $189.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/venta1.png" class="card-img-top" alt="Switch OLED">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">CALL OF DUTY</h5>
+          <p class="text-primary fw-bold">Precio: COP $179.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar 
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/venta3.png" class="card-img-top" alt="Elden Ring">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GEARS OF WAR</h5>
+          <p class="text-primary fw-bold">Precio: COP $229.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 5 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/venta2.png" class="card-img-top" alt="Headset Gamer">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">MORTAL KOMBAT</h5>
+          <p class="text-primary fw-bold">Precio: COP $160.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+
+
+<header id="INICIO" class="bg-danger text-white text-center py-7 mt-3">
+  <div class="container">
+      <h1> JUEGOS DE NINTENDO SWITCH</h1>
+      <p><strong>Al Mejor Precio</strong</p>
+    </div>
+
+     </div>
+  </div>
+</header>
+
+<style>
+    @media (min-width: 970px) {
+      .col-lg-1-5 {
+        flex: 0 0 auto;
+        width: 25%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  
+  <div class="row g-4">
+
+    <!-- Tarjeta 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/NINTEN1.PNG" class="card-img-top" alt="PS5">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">SUPER MARIO</h5>
+          <p class="text-primary fw-bold">Precio: COP $219.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/NINTEN2.PNG" class="card-img-top" alt="Xbox">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">FORTNITE</h5>
+          <p class="text-primary fw-bold">Precio:COP $182.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/CARRUSEL1.PNG" class="card-img-top" alt="Switch OLED">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">EA SPORTS FC 25</h5>
+          <p class="text-primary fw-bold">Precio: COP $179.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar 
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/NINTEN4.PNG" class="card-img-top" alt="Elden Ring">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">MINECRAFT</h5>
+          <p class="text-primary fw-bold">Precio: COP $160.650</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 5 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-1-5">
+      <div class="card h-100 shadow-sm">
+        <img src="img/NINTEN5.PNG" class="card-img-top" alt="Headset Gamer">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">LEGEND OF ZELDA</h5>
+          <p class="text-primary fw-bold">Precio: COP $278.900</p>
+          <a href="https://wa.me/+573245841453" target="_blank" class="btn btn-success mt-auto">
+            Comprar
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+  
+<br>
+<br>
+<footer class="bg-dark text-white text-center py-1">
+    <p> PIXEL GAMER / cuida, cumple y reserva todos tus derechos 2025</p>
+</footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
